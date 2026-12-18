@@ -8,7 +8,7 @@ case $role in
   1) git add templates/ ;;
   2) git add app.py requirements.txt ;;
   3) git add db/ ;;
-  4) git add Dockerfile docker-compose.yml .dockerignore .gitignore push.sh ;;
+  4) git add Dockerfile docker-compose.yml Jenkinsfile .dockerignore .gitignore push.sh ;;
   *) echo "Invalid role"; exit 1 ;;
 esac
 
